@@ -59,7 +59,6 @@ TypeScript          Planned
 
 - GitHub: [@naitik595](https://github.com/naitik595)
 - LinkedIn: [Naitik Rajput](https://www.linkedin.com/in/naitik-rajput-8740133b2/)
-- Email: [naitik04560@gmail.com](mailto:naitik04560@gmail.com)
 
 <div align="center">
 
